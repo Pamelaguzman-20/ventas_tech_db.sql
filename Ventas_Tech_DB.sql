@@ -1,15 +1,20 @@
+--CREATE BASE DE DATOS
+IF DB_ID('Ventas_Tech_DB') IS NULL
+BEGIN
+    CREATE DATABASE Ventas_Tech_DB;
+END;
+GO
+
+--- Nos posicionamos sobre la base para el resto de las operaciones
+USE Ventas_Tech_DB;
+GO
+
 --- SECCION 1 DROP TABLES
 
 DROP TABLE IF EXISTS ventas;
 DROP TABLE IF EXISTS productos;
 DROP TABLE IF EXISTS clientes;
 DROP TABLE IF EXISTS categorias;
-
---CREATE BASE DE DATOS
-CREATE DATABASE Ventas_Tech_DB;
-GO
-USE Ventas_Tech_DB;
-GO
 
 --SECCION 2 CREATE TABLES
 ---DDL 
